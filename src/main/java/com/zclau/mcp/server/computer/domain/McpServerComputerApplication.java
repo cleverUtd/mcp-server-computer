@@ -15,7 +15,6 @@ public class McpServerComputerApplication implements CommandLineRunner {
 
     public static void main(String[] args) {
         SpringApplication.run(McpServerComputerApplication.class, args);
-        log.info("mcp server computer start!");
     }
 
 
