@@ -1,4 +1,4 @@
-package com.zclau.mcp.server.computer.domain;
+package com.zclau.mcp.server.computer;
 
 import com.zclau.mcp.server.computer.domain.service.ComputerService;
 import lombok.extern.slf4j.Slf4j;

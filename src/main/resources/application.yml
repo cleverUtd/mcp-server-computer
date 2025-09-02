@@ -10,15 +10,16 @@ spring:
 
   main:
     banner-mode: off
-    web-application-type: none
+#    web-application-type: none
 
 logging:
-  pattern:
-    console:
+#  pattern:
+#    console:
   file:
     name: ${spring.application.name}.log
 
 server:
+  port: 8101
   servlet:
     encoding:
       charset: UTF-8
